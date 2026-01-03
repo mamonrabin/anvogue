@@ -38,7 +38,7 @@ const MyAccount = () => {
                                 <div className="heading flex flex-col items-center justify-center">
                                     <div className="avatar">
                                         <Image
-                                            src={'/images/avatar/1.png'}
+                                            src={'/images/avatar/1.webp'}
                                             width={300}
                                             height={300}
                                             alt='avatar'
@@ -116,7 +116,7 @@ const MyAccount = () => {
                                                     </th>
                                                     <td className="py-3">
                                                         <Link href={'/product/default'} className="product flex items-center gap-3">
-                                                            <Image src={'/images/product/1000x1000.png'} width={400} height={400} alt='Contrasting sweatshirt' className="flex-shrink-0 w-12 h-12 rounded" />
+                                                            <Image src={'/images/product/2-2.webp'} width={400} height={400} alt='Contrasting sweatshirt' className="flex-shrink-0 w-12 h-12 rounded" />
                                                             <div className="info flex flex-col">
                                                                 <strong className="product_name text-button">Contrasting sweatshirt</strong>
                                                                 <span className="product_tag caption1 text-secondary">Women, Clothing</span>
@@ -134,7 +134,7 @@ const MyAccount = () => {
                                                     </th>
                                                     <td className="py-3">
                                                         <Link href={'/product/default'} className="product flex items-center gap-3">
-                                                            <Image src={'/images/product/1000x1000.png'} width={400} height={400} alt='Faux-leather trousers' className="flex-shrink-0 w-12 h-12 rounded" />
+                                                            <Image src={'/images/product/2-2.webp'} width={400} height={400} alt='Faux-leather trousers' className="flex-shrink-0 w-12 h-12 rounded" />
                                                             <div className="info flex flex-col">
                                                                 <strong className="product_name text-button">Faux-leather trousers</strong>
                                                                 <span className="product_tag caption1 text-secondary">Women, Clothing</span>
@@ -152,7 +152,7 @@ const MyAccount = () => {
                                                     </th>
                                                     <td className="py-3">
                                                         <Link href={'/product/default'} className="product flex items-center gap-3">
-                                                            <Image src={'/images/product/1000x1000.png'} width={400} height={400} alt='V-neck knitted top' className="flex-shrink-0 w-12 h-12 rounded" />
+                                                            <Image src={'/images/product/2-2.webp'} width={400} height={400} alt='V-neck knitted top' className="flex-shrink-0 w-12 h-12 rounded" />
                                                             <div className="info flex flex-col">
                                                                 <strong className="product_name text-button">V-neck knitted top</strong>
                                                                 <span className="product_tag caption1 text-secondary">Women, Clothing</span>
@@ -170,7 +170,7 @@ const MyAccount = () => {
                                                     </th>
                                                     <td className="py-3">
                                                         <Link href={'/product/default'} className="product flex items-center gap-3">
-                                                            <Image src={'/images/product/1000x1000.png'} width={400} height={400} alt='Contrasting sweatshirt' className="flex-shrink-0 w-12 h-12 rounded" />
+                                                            <Image src={'/images/product/2-2.webp'} width={400} height={400} alt='Contrasting sweatshirt' className="flex-shrink-0 w-12 h-12 rounded" />
                                                             <div className="info flex flex-col">
                                                                 <strong className="product_name text-button">Contrasting sweatshirt</strong>
                                                                 <span className="product_tag caption1 text-secondary">Women, Clothing</span>
@@ -188,7 +188,7 @@ const MyAccount = () => {
                                                     </th>
                                                     <td className="py-3">
                                                         <Link href={'/product/default'} className="product flex items-center gap-3">
-                                                            <Image src={'/images/product/1000x1000.png'} width={400} height={400} alt='Faux-leather trousers' className="flex-shrink-0 w-12 h-12 rounded" />
+                                                            <Image src={'/images/product/2-2.webp'} width={400} height={400} alt='Faux-leather trousers' className="flex-shrink-0 w-12 h-12 rounded" />
                                                             <div className="info flex flex-col">
                                                                 <strong className="product_name text-button">Faux-leather trousers</strong>
                                                                 <span className="product_tag caption1 text-secondary">Women, Clothing</span>
@@ -206,7 +206,7 @@ const MyAccount = () => {
                                                     </th>
                                                     <td className="py-3">
                                                         <Link href={'/product/default'} className="product flex items-center gap-3">
-                                                            <Image src={'/images/product/1000x1000.png'} width={400} height={400} alt='V-neck knitted top' className="flex-shrink-0 w-12 h-12 rounded" />
+                                                            <Image src={'/images/product/2-2.webp'} width={400} height={400} alt='V-neck knitted top' className="flex-shrink-0 w-12 h-12 rounded" />
                                                             <div className="info flex flex-col">
                                                                 <strong className="product_name text-button">V-neck knitted top</strong>
                                                                 <span className="product_tag caption1 text-secondary">Women, Clothing</span>
@@ -260,7 +260,7 @@ const MyAccount = () => {
                                                 <Link href={'/product/default'} className="flex items-center gap-5">
                                                     <div className="bg-img flex-shrink-0 md:w-[100px] w-20 aspect-square rounded-lg overflow-hidden">
                                                         <Image
-                                                            src={'/images/product/1000x1000.png'}
+                                                            src={'/images/product/2-2.webp'}
                                                             width={1000}
                                                             height={1000}
                                                             alt={'Contrasting sheepskin sweatshirt'}
@@ -286,7 +286,7 @@ const MyAccount = () => {
                                                 <Link href={'/product/default'} className="flex items-center gap-5">
                                                     <div className="bg-img flex-shrink-0 md:w-[100px] w-20 aspect-square rounded-lg overflow-hidden">
                                                         <Image
-                                                            src={'/images/product/1000x1000.png'}
+                                                            src={'/images/product/2-2.webp'}
                                                             width={1000}
                                                             height={1000}
                                                             alt={'Contrasting sheepskin sweatshirt'}
@@ -330,7 +330,7 @@ const MyAccount = () => {
                                                 <Link href={'/product/default'} className="flex items-center gap-5">
                                                     <div className="bg-img flex-shrink-0 md:w-[100px] w-20 aspect-square rounded-lg overflow-hidden">
                                                         <Image
-                                                            src={'/images/product/1000x1000.png'}
+                                                            src={'/images/product/2-2.webp'}
                                                             width={1000}
                                                             height={1000}
                                                             alt={'Contrasting sheepskin sweatshirt'}
@@ -374,7 +374,7 @@ const MyAccount = () => {
                                                 <Link href={'/product/default'} className="flex items-center gap-5">
                                                     <div className="bg-img flex-shrink-0 md:w-[100px] w-20 aspect-square rounded-lg overflow-hidden">
                                                         <Image
-                                                            src={'/images/product/1000x1000.png'}
+                                                            src={'/images/product/2-2.webp'}
                                                             width={1000}
                                                             height={1000}
                                                             alt={'Contrasting sheepskin sweatshirt'}
@@ -418,7 +418,7 @@ const MyAccount = () => {
                                                 <Link href={'/product/default'} className="flex items-center gap-5">
                                                     <div className="bg-img flex-shrink-0 md:w-[100px] w-20 aspect-square rounded-lg overflow-hidden">
                                                         <Image
-                                                            src={'/images/product/1000x1000.png'}
+                                                            src={'/images/product/2-2.webp'}
                                                             width={1000}
                                                             height={1000}
                                                             alt={'Contrasting sheepskin sweatshirt'}
@@ -568,7 +568,7 @@ const MyAccount = () => {
                                             <div className="bg_img flex-shrink-0 relative w-[7.5rem] h-[7.5rem] rounded-lg overflow-hidden bg-surface">
                                                 <span className="ph ph-image text-5xl absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-secondary"></span>
                                                 <Image
-                                                    src={'/images/avatar/1.png'}
+                                                    src={'/images/avatar/1.webp'}
                                                     width={300}
                                                     height={300}
                                                     alt='avatar'
@@ -678,7 +678,7 @@ const MyAccount = () => {
                                 <Link href={'/product/default'} className="flex items-center gap-5">
                                     <div className="bg-img flex-shrink-0 md:w-[100px] w-20 aspect-square rounded-lg overflow-hidden">
                                         <Image
-                                            src={'/images/product/1000x1000.png'}
+                                            src={'/images/product/2-2.webp'}
                                             width={1000}
                                             height={1000}
                                             alt={'Contrasting sheepskin sweatshirt'}
@@ -704,7 +704,7 @@ const MyAccount = () => {
                                 <Link href={'/product/default'} className="flex items-center gap-5">
                                     <div className="bg-img flex-shrink-0 md:w-[100px] w-20 aspect-square rounded-lg overflow-hidden">
                                         <Image
-                                            src={'/images/product/1000x1000.png'}
+                                            src={'/images/product/2-2.webp'}
                                             width={1000}
                                             height={1000}
                                             alt={'Contrasting sheepskin sweatshirt'}
